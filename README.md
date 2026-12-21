@@ -33,7 +33,7 @@ Then ask in natural language, e.g. *"set up an LLM wiki here"*. No further confi
 |---|---|:---:|:---:|
 | [llm-wiki-manager](https://github.com/sametbrr/llm-wiki-manager) | Personal LLM-managed wiki: ingest sources, cross-reference pages, query with citations, lint | ✓ | ✓ |
 | [look-again](https://github.com/sametbrr/look-again) | Save conversation checkpoints as markdown and resume with full context; one folder shared by both agents | ✓ | ✓ |
-| [prompt-architect](https://github.com/sametbrr/prompt-architect) | Turn a rough request into an expert prompt tuned to the detected Claude or OpenAI/Codex model, with a 12-gate review | ✓ | ✓ |
+| [prompt-architect](https://github.com/sametbrr/prompt-architect) | Turn a rough request into an expert prompt tuned to the detected Claude, OpenAI/Codex, Gemini or Grok model, with a quality-gate review | ✓ | ✓ |
 | [github-manager](https://github.com/sametbrr/github-manager) | Audit and strengthen any GitHub account: profile, profile README, descriptions, topics, READMEs, release workflows (bundles readme-standard) | ✓ | ✓ |
 | [crypt-sync](https://github.com/sametbrr/crypt-sync) | Keep `.env` and secret files encrypted in git, synced across machines via age — **needs `npm install -g crypt-sync`** | ✓ | ✓ |
 | [project-radar](https://github.com/sametbrr/project-radar) | Daily Turkish HTML radar report of trending GitHub projects with a persistent watchlist | ✓ | — |

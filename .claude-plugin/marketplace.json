@@ -79,16 +79,18 @@
       "source": {
         "source": "url",
         "url": "https://github.com/sametbrr/prompt-architect.git",
-        "ref": "v4.0.1"
+        "ref": "v4.1.0"
       },
-      "description": "Turns any rough request into a structured, domain-aware expert prompt tuned to the detected Claude or OpenAI/Codex model, with a 12-gate quality review",
-      "version": "4.0.1",
+      "description": "Turns any rough request into a structured, domain-aware expert prompt tuned to the detected Claude, OpenAI/Codex, Gemini or Grok model, with a quality-gate review",
+      "version": "4.1.0",
       "category": "productivity",
       "keywords": [
         "prompting",
         "prompt-engineering",
         "claude",
-        "openai"
+        "openai",
+        "gemini",
+        "grok"
       ],
       "homepage": "https://github.com/sametbrr/prompt-architect",
       "author": {

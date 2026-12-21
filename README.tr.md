@@ -33,7 +33,7 @@ Sonra doğal dille isteyin, örn. *"burada bir LLM wiki kur"*. Çoğu plugin ba�
 |---|---|:---:|:---:|
 | [llm-wiki-manager](https://github.com/sametbrr/llm-wiki-manager) | LLM'in yönettiği kişisel wiki: kaynak ekleme, sayfalar arası referans, kaynaklı sorgu, lint | ✓ | ✓ |
 | [look-again](https://github.com/sametbrr/look-again) | Konuşma checkpoint'lerini markdown olarak kaydeder, tam bağlamla devam ettirir; iki ajan aynı klasörü kullanır | ✓ | ✓ |
-| [prompt-architect](https://github.com/sametbrr/prompt-architect) | Kaba bir isteği, tespit edilen Claude ya da OpenAI/Codex modeline göre ayarlanmış uzman prompt'a çevirir; 12 kapılı inceleme | ✓ | ✓ |
+| [prompt-architect](https://github.com/sametbrr/prompt-architect) | Kaba bir isteği, tespit edilen Claude, OpenAI/Codex, Gemini ya da Grok modeline göre ayarlanmış uzman prompt'a çevirir; kalite kapılı inceleme | ✓ | ✓ |
 | [github-manager](https://github.com/sametbrr/github-manager) | Herhangi bir GitHub hesabını denetler ve güçlendirir: profil, profil README'si, açıklamalar, topic'ler, README'ler, release workflow'ları (readme-standard dahil) | ✓ | ✓ |
 | [crypt-sync](https://github.com/sametbrr/crypt-sync) | `.env` ve secret dosyalarını git'te age ile şifreli tutar, makineler arası senkronlar — **`npm install -g crypt-sync` gerekir** | ✓ | ✓ |
 | [project-radar](https://github.com/sametbrr/project-radar) | GitHub trend projelerinin günlük Türkçe HTML radar raporu ve kalıcı izleme listesi | ✓ | — |
